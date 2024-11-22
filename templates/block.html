@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Block {{ block.name }}</h1>
+    </header>
+    <main>
+        <div class="block-details">
+            <div class="tank large main" title="Main Tank: {{ block.main_tank }} L">
+                Main Tank: {{ block.main_tank }} L
+            </div>
+            <div class="tank large stp-large" title="STP Tank: {{ block.stp_tank }} L">
+                STP Tank: {{ block.stp_tank }} L
+            </div>
+            <div class="stats">
+                <p><span class="stat-label">Today's Usage:</span> {{ block.usage_today }} L</p>
+                <p><span class="stat-label">Forecasted Usage:</span> {{ block.forecast_usage }} L</p>
+                <p><span class="stat-label">Status:</span> {{ 'Filling' if block.filling else 'Idle' }}</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <a href="/" class="btn back-btn">Back to Dashboard</a>
+    </footer>    
+</body>
+</html>

@@ -1,0 +1,160 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+header {
+    text-align: center;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.block, .pump, .stp {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.2s ease;
+}
+
+.block:hover, .pump:hover, .stp:hover {
+    transform: scale(1.05);
+}
+
+.tank {
+    margin: 5px 0;
+    padding: 5px;
+    background-color: #ddd;
+    border-radius: 5px;
+}
+
+.tank.large {
+    margin: 5px 0;
+    padding: 5px;
+    background-color: #ddd;
+    border-radius: 5px;
+    display: flex;
+}
+
+.tank.main {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.tank.stp {
+    background-color: #2196F3;
+    color: white;
+}
+
+.tank.large.stp-large {
+    background-color: #2196F3;
+    color: white;
+}
+
+#mode-selector {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.mode-btn {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #ddd;
+    color: #333;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.mode-btn.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.mode-btn:hover {
+    transform: scale(1.05);
+}
+
+.stats {
+    margin: 20px 0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.stat-label {
+    font-weight: bold;
+    color: #4CAF50;
+    margin-right: 10px;
+}
+
+.btn.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn.back-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* Pump and STP Status Blinking */
+.pump.pumping {
+    background-color: #4CAF50;
+    color: white;
+    animation: blink 1s infinite;
+}
+
+.stp.normal {
+    background-color: #4CAF50;
+    color: white;
+    animation: blink 1s infinite;
+}
+
+.stp.malfunction {
+    background-color: #FF5722;
+    color: white;
+    animation: blink-fast 0.5s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes blink-fast {
+    50% {
+        opacity: 0.3;
+    }
+}
+
+

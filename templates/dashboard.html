@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Supply Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Water Supply Dashboard</h1>
+    </header>
+    <main>
+        <section id="blocks">
+            <h2>Blocks</h2>
+            <div class="grid">
+                {% for block in blocks %}
+                <div class="block" data-id="{{ block.name }}">
+                    <h3>{{ block.name }}</h3>
+                    <div class="tank main" title="Main Tank: {{ block.main_tank }}%">
+                        {{ block.main_tank }}%
+                    </div>
+                    <div class="tank stp" title="STP Tank: {{ block.stp_tank }}%">
+                        {{ block.stp_tank }}%
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+        <section id="pumps">
+            <h2>Pumps</h2>
+            <div class="grid">
+                {% for pump in pumps %}
+                <div class="pump" data-id="{{ pump.name }}">
+                    <h3>{{ pump.name }}</h3>
+                    <p>{{ pump.serving if pump.status == 'on' else 'Idle' }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+        <section id="stps">
+            <h2>STPs</h2>
+            <div class="grid">
+                {% for stp in stps %}
+                <div class="stp">
+                    <h3>{{ stp.name }}</h3>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div id="mode-selector">
+            <button id="ai-agent" class="mode-btn active">AI Agent</button>
+            <button id="manual" class="mode-btn">Manual</button>
+            <button id="conservation" class="mode-btn">Conservation</button>
+        </div>
+    </footer>    
+</body>
+</html>

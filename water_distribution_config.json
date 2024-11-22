@@ -1,0 +1,112 @@
+{
+    "blocks": {
+        "total_blocks": 22,
+        "daily_limits": {
+            "freshwater": 58000,
+            "treated_water": 7000
+        },
+        "tank_sizes": {
+            "freshwater": 20000,
+            "treated_water": 3000
+        }
+    },
+    "pumps": {
+        "capacity_per_hour": 10000,
+        "max_daily_runtime": 12,
+        "block_mappings": {
+            "Pump1": [
+                "BlockA",
+                "BlockB"
+            ],
+            "Pump2": [
+                "BlockC",
+                "BlockD"
+            ],
+            "Pump3": [
+                "BlockE",
+                "BlockF"
+            ],
+            "Pump4": [
+                "BlockG",
+                "BlockH"
+            ],
+            "Pump5": [
+                "BlockI",
+                "BlockJ"
+            ],
+            "Pump6": [
+                "BlockK",
+                "BlockL"
+            ],
+            "Pump7": [
+                "BlockM",
+                "BlockN"
+            ],
+            "Pump8": [
+                "BlockO",
+                "BlockP"
+            ],
+            "Pump9": [
+                "BlockQ",
+                "BlockR"
+            ],
+            "Pump10": [
+                "BlockS",
+                "BlockT"
+            ],
+            "Pump11": [
+                "BlockU",
+                "BlockV"
+            ]
+        }
+    },
+    "stps": {
+        "total_stps": 4,
+        "zones": {
+            "STP1": [
+                "BlockA",
+                "BlockB",
+                "BlockC",
+                "BlockD",
+                "BlockE",
+                "BlockF"
+            ],
+            "STP2": [
+                "BlockG",
+                "BlockH",
+                "BlockI",
+                "BlockJ",
+                "BlockK",
+                "BlockL"
+            ],
+            "STP3": [
+                "BlockM",
+                "BlockN",
+                "BlockO",
+                "BlockP",
+                "BlockQ",
+                "BlockR"
+            ],
+            "STP4": [
+                "BlockS",
+                "BlockT",
+                "BlockU",
+                "BlockV"
+            ]
+        }
+    },
+    "constraints": {
+        "daily_consumption_limit": 1276000,
+        "pump_simultaneous_block_limit": 1
+    },
+    "weather_factors": {
+        "rainfall_mm": [
+            0,
+            200
+        ],
+        "temperature_c": [
+            -10,
+            45
+        ]
+    }
+}
