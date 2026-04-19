@@ -8,7 +8,7 @@ TREATED_WATER_LIMIT = 7000  # liters #STP
 FRESH_WATER_TANK_SIZE = 20000  # liters
 TREATED_WATER_TANK_SIZE = 3000  # liters
 
-# Seasonal base water usage adjustments (liters/day)
+# Monthly base water usage adjustments (liters/day)
 SEASONAL_BASE_USAGE = {
     1: 0.95, 2: 0.95, 3: 1.05, 4: 1.10, 5: 1.15, 6: 1.10,
     7: 1.00, 8: 0.95, 9: 0.90, 10: 0.90, 11: 0.85, 12: 0.85
